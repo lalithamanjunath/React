@@ -25,6 +25,13 @@ function App() {
           >
             Red</button>
 
+            <button
+            className="outline-none px-4 py-1 rounded-full text-white shadow-lg"
+            style={{ backgroundColor: "indigo" }}
+            onClick={() => setColor("indigo")}
+          >
+            Indigo</button>
+
           <button
             className="outline-none px-4 py-1 rounded-full text-white shadow-lg"
             style={{ backgroundColor: "blue" }}
